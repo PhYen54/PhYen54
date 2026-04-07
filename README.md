@@ -1,7 +1,7 @@
 <h3>👨‍💻 About Me</h3>
 <br/>
 <p>
-  🎓 I am a final-year student at UIT with a strong passion for Data Science, Machine Learning, and AI.<br/><br/>
+  🎓 I am a graduated student at UIT with a strong passion for Data Science, Machine Learning, and AI.<br/><br/>
   🤟 I strive to develop myself following the T-shaped model, constantly looking to connect perspectives across different fields.<br/><br/>
   📚 This space is where I document my learning materials and the problems that spark my interest to solve.
 </p>
